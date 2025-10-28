@@ -28,11 +28,17 @@ const Navbar = () => {
 
           {/* if you have text you want besides your logo it comes here.
           Otherwise delete this if you don't need it. */}
-          <img
+          {/* <img
             src={logotext}
             alt="logo"
             className="sm:w-[90px] sm:h-[90px] w-[85px] h-[85px] -ml-[0.6rem] object-contain"
-          />
+          /> */}
+          <span
+                className="sm:text-battleGray sm:text-[40px] 
+                text-eerieBlack text-[40px] font-mova
+                font-extrabold uppercase">
+                Anam
+              </span>
         </Link>
         <ul className="list-none hidden sm:flex flex-row gap-14 mt-2">
           {navLinks.map((nav) => (

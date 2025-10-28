@@ -124,11 +124,12 @@ const Projects = () => {
         <motion.p
           variants={fadeIn('', '', 0.1, 1)}
           className="mt-4 text-taupe text-[18px] max-w-3xl leading-[30px]">
-          These projects demonstrate my expertise with practical examples of
+            Proyek-proyek ini menunjukkan keahlian saya dengan contoh-contoh praktis dari beberapa pekerjaan saya, termasuk deskripsi singkat dan tautan ke repositori kode serta demo langsung. Proyek-proyek ini menunjukkan kemampuan saya dalam mengatasi tantangan yang rumit, beradaptasi dengan berbagai teknologi, dan mengawasi proyek secara efisien.
+          {/* These projects demonstrate my expertise with practical examples of
           some of my work, including brief descriptions and links to code
           repositories and live demos. They showcase my ability to tackle
           intricate challenges, adapt to various technologies, and efficiently
-          oversee projects.
+          oversee projects. */}
         </motion.p>
       </div>
 

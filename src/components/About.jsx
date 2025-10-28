@@ -37,12 +37,14 @@ const About = () => {
       <motion.p
         variants={fadeIn('', '', 0.1, 1)}
         className="mt-4 text-taupe text-[18px] max-w-3xl leading-[30px]">
-        Lorem ipsum dolor sit, amet consectetur adipisicing elit. Debitis
-        sapiente ipsum dolorum dicta eaque cumque inventore molestias, beatae ea
-        quaerat alias accusamus voluptas autem! Alias odit voluptates in totam
-        vitae dignissimos minus eaque culpa unde tempore dolore aperiam
-        obcaecati voluptatum aliquam corrupti, suscipit accusamus! Odit unde
-        veniam dolorum ipsum doloribus.
+        Saya adalah lulusan Teknik Informatika dengan pengalaman di bidang
+        teknologi dan manajemen operasional, meliputi Frontend & Fullstack
+        Developer serta Direct Sales Executive. Pengalaman saya menggabungkan
+        kemampuan analisis, koordinasi tim, serta komunikasi yang efektif dalam
+        mencapai target kerja. Saya terbiasa bekerja dengan data, memecahkan
+        masalah secara logis, dan memastikan efisiensi proses di lapangan maupun
+        dalam sistem digital.
+
       </motion.p>
 
       <div className="mt-20 flex flex-wrap gap-10">
